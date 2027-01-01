@@ -22,7 +22,8 @@
 
 
 DeepSpeech2 speech recognition (English / Japanese) in PyTorch, trained with the
-[Sakura](https://github.com/zakuro-ai/sakura) runtime. A clean, modular take on SeanNaren's
+[Sakura](https://github.com/zakuro-ai/sakura) runtime ([documentation](https://docs.zakuro-ai.com/sakura/overview))
+from [Zakuro AI](https://zakuro-ai.com). A clean, modular take on SeanNaren's
 implementation (trainers, models, loggers, decoders), driven by a single YAML configuration.
 A pretrained Japanese model reaches `CER = 34` on the JSUT test set.
 
@@ -176,3 +177,7 @@ Everything is driven by `asr_deepspeech/config.yml`, loaded into the global `cfg
 make test                       # pytest
 uv tool run ruff check . && uv tool run ruff format --check .
 ```
+
+---
+
+Maintained by [Zakuro AI](https://zakuro-ai.com) — build custom AI models on your own data with [L'Atelier](https://zakuro-ai.com/atelier) and accelerate PyTorch training with [Sakura](https://docs.zakuro-ai.com/sakura/overview) on [Zakuro compute](https://zakuro-ai.com/developers).
